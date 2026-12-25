@@ -1,0 +1,4 @@
+- insert:
+    - id: sidebar-browser
+      name: '@yanchun413/dsh-sidebar-browser'
+      config: {}

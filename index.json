@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "title": {
+    "en": "yanchun413 DSH plugins",
+    "zh": "yanchun413 的 DSH 插件"
+  },
+  "plugins": [
+    {
+      "name": "@yanchun413/dsh-sidebar-browser",
+      "title": {
+        "en": "Sidebar Browser",
+        "zh": "内置侧栏浏览器控制"
+      },
+      "description": "Operate the DSH right-sidebar built-in browser from agent tools: read, click, type, scroll, screenshot.",
+      "icon": "icons/dsh-sidebar-browser.svg",
+      "author": "yanchun413",
+      "homepage": "https://github.com/yanchun413/dsh-sidebar-browser#readme",
+      "repository": {
+        "url": "https://github.com/yanchun413/dsh-sidebar-browser"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798190902,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0"
+          }
+        }
+      ]
+    }
+  ]
+}

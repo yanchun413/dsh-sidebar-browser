@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>内置浏览器测试页</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; max-width: 720px; }
+  input, textarea, select, button { font-size: 15px; margin: 4px 0; }
+  #out { padding: 8px; border: 1px solid #ccc; border-radius: 6px; min-height: 24px; }
+  .spacer { height: 1400px; }
+</style>
+</head>
+<body>
+<h1>内置浏览器测试页</h1>
+<p>用于验证 <code>builtin_browser_*</code> 工具。资源全部内联，不请求外网。</p>
+
+<button id="btn">点我计数</button>
+<span id="count" aria-live="polite">0</span>
+
+<p><label>姓名 <input id="name" placeholder="请输入姓名"></label>
+<button id="say">显示问候</button></p>
+<div id="out">等待操作…</div>
+
+<p>
+  <select id="sel">
+    <option value="">请选择</option>
+    <option value="apple">苹果</option>
+    <option value="banana">香蕉</option>
+  </select>
+  <input id="agree" type="checkbox"> <label for="agree">同意</label>
+</p>
+<p><label>备注 <textarea id="note" rows="2" cols="40"></textarea></label></p>
+<p>可编辑区域：<span id="ce" contenteditable="true" style="display:inline-block;border:1px solid #bbb;padding:4px;min-width:120px">点这里编辑</span></p>
+<p>上传文件：<input id="file" type="file"></p>
+<div class="spacer"></div>
+<p>页面底部内容（滚动到这里说明滚动测试通过）。</p>
+<script>
+  let count = 0;
+  const countEl = document.getElementById('count');
+  document.getElementById('btn').addEventListener('click', () => { count += 1; countEl.textContent = String(count); });
+  document.getElementById('say').addEventListener('click', () => {
+    const name = document.getElementById('name').value.trim() || '匿名';
+    document.getElementById('out').textContent = '你好，' + name + '！';
+  });
+  document.getElementById('file').addEventListener('change', () => {
+    const f = document.getElementById('file').files[0];
+    document.getElementById('out').textContent = f ? '已选择文件：' + f.name + '（' + f.size + ' 字节）' : '未选择文件';
+  });
+</script>
+</body>
+</html>

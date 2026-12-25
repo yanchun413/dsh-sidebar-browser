@@ -1,0 +1,50 @@
+{
+  "name": "@yanchun413/dsh-sidebar-browser",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Operate the DSH right-sidebar built-in browser (Electron webview) from agent tools: read, click, type, scroll, screenshot.",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "browser",
+    "sidebar",
+    "automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yanchun413/dsh-sidebar-browser.git"
+  },
+  "homepage": "https://github.com/yanchun413/dsh-sidebar-browser#readme",
+  "bugs": {
+    "url": "https://github.com/yanchun413/dsh-sidebar-browser/issues"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.2 <0.4.0"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "bridge.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
