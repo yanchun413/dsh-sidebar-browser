@@ -21,11 +21,9 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798194248,
+          "publishTimestamp": 1798194297,
           "source": {
-            "type": "git",
-            "url": "https://github.com/yanchun413/dsh-sidebar-browser",
-            "commit": "83a9599809fe7a09c05e436742931d9350ba0e5c"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.2 <0.4.0"
