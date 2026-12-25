@@ -42,6 +42,16 @@ dsh plugin --profile desktop add github:yanchun413/dsh-sidebar-browser
 
 Restart DSH afterwards. On success the host writes `data/runtime.json` (DSH pid, 15 tool names, version) and `data/events.log` for diagnostics.
 
+### 在 DSH 插件商店「发现」里安装
+
+在 DSH 中打开 **设置 → 插件 → 实验性插件 → 自定义插件索引**，然后在插件页「发现」→ **添加索引源**，粘贴：
+
+```text
+https://raw.githubusercontent.com/yanchun413/dsh-sidebar-browser/master/index.json
+```
+
+搜索 `dsh-sidebar-browser` 即可安装（索引里的来源为 GitHub 仓库 commit）。插件图标与条目信息也在本仓库 `index.json` 和 `icons/` 中维护。
+
 ## Usage
 
 1. In a DSH conversation ask: “用内置浏览器打开 https://example.com ，快照页面并截图”.
